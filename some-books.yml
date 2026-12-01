@@ -2,12 +2,25 @@
 
 # Book History
 # Newer books are most recent first
+-   title: 'The Score: How to Stop Playing Somebody Else's Game'
+    author: ' Nguyen, C. Thi'
+    isbn: ' 0593655672'
+    leader: 'Stephen H.'
+    date: '2027-01-16'
+    current: true 
+
+-   title: 'Immigrants'
+    author: 'Dingley, Art'
+    isbn: 'B0G99BFBJH'
+    leader: 'Joe A.'
+    date: '2026-11-21'
+    notes: https://littoralbooks.com/product/immigrants-by-art-dingley/
+
 -   title: 'All Systems Red : Book 1 of 8: The Murderbot Diaries'
     author: 'Wells, Martha'
     isbn: '1250389828'
     leader: 'Bill B.'
     date: '2026-10-10'
-    current: true
 
 -   title: 'Project Hail Mary'
     author: 'Weir, Andy'
